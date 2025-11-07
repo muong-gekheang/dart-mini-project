@@ -1,0 +1,68 @@
+[
+  {
+    "medicalRecordId": "M1",
+    "date": "2025-09-18T00:00:00.000",
+    "diagnosis": "Chronic lower back pain due to mild lumbar disc degeneration (L4–L5)",
+    "treatment": "Continue physiotherapy twice a week, avoid heavy lifting, apply warm compress daily",
+    "medicines": [
+      "Naproxen 250mg",
+      "Omeprazole 20mg",
+      "Vitamin B12 supplement"
+    ],
+    "notes": "Patient reports gradual improvement, advised to continue same routine and return in 4 weeks."
+  },
+  {
+    "medicalRecordId": "M2",
+    "date": "2025-08-12T00:00:00.000",
+    "diagnosis": "Stage 1 Hypertension",
+    "treatment": "Continue Lisinopril 10mg daily, reduce salt intake, exercise regularly",
+    "medicines": [
+      "Lisinopril 10mg"
+    ],
+    "notes": "Blood pressure slightly improved. Advised to monitor BP daily."
+  },
+  {
+    "medicalRecordId": "M3",
+    "date": "2025-10-03T00:00:00.000",
+    "diagnosis": "Post-surgical wound healing assessment",
+    "treatment": "Clean wound with antiseptic daily, continue antibiotics for 5 days",
+    "medicines": [
+      "Amoxicillin 500mg",
+      "Paracetamol 500mg"
+    ],
+    "notes": "Healing well, no sign of infection. Next review in 10 days."
+  },
+  {
+    "medicalRecordId": "M4",
+    "date": "2025-07-27T00:00:00.000",
+    "diagnosis": "Viral upper respiratory infection",
+    "treatment": "Rest, hydration, symptomatic treatment only",
+    "medicines": [
+      "Paracetamol 500mg",
+      "Cetirizine 10mg"
+    ],
+    "notes": "Symptoms mild, patient advised to return if fever persists beyond 3 days."
+  },
+  {
+    "medicalRecordId": "M5",
+    "date": "2025-09-01T00:00:00.000",
+    "diagnosis": "Type 2 Diabetes Mellitus",
+    "treatment": "Maintain diet control, continue Metformin 500mg twice daily",
+    "medicines": [
+      "Metformin 500mg"
+    ],
+    "notes": "Blood glucose stable. Next HbA1c check in 3 months."
+  },
+  {
+    "medicalRecordId": "M6",
+    "date": "2025-12-10T00:00:00.000",
+    "diagnosis": "Chronic lower back pain due to mild lumbar disc degeneration (L4–L5).",
+    "treatment": "Continue physiotherapy twice a week, maintain proper posture and avoid heavy lifting, Apply warm compress to the lower back for 15–20 minutes daily,Continue prescribed medications for pain management.",
+    "medicines": [
+      "Naproxen 250 mg",
+      "Omeprazole 20 mg",
+      "Vitamin B12 supplement"
+    ],
+    "notes": "Patient reports gradual improvement with reduced pain intensity. Continue current plan and review in 4 weeks. If pain worsens, MRI re-evaluation will be considered."
+  }
+]

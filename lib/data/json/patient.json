@@ -1,0 +1,65 @@
+[
+  {
+    "patientId": "P1",
+    "fullName": "David Chen",
+    "dateOfBirth": "2001-01-12T00:00:00.000",
+    "gender": "male",
+    "phoneNumber": "012983746"
+  },
+  {
+    "patientId": "P2",
+    "fullName": "Jessica Howart",
+    "dateOfBirth": "2001-01-12T00:00:00.000",
+    "gender": "female",
+    "phoneNumber": "0965757009"
+  },
+  {
+    "patientId": "P3",
+    "fullName": "Andrew Hasher",
+    "dateOfBirth": "1998-12-10T00:00:00.000",
+    "gender": "male",
+    "phoneNumber": "012584968"
+  },
+  {
+    "patientId": "P4",
+    "fullName": "Jenhson Howler",
+    "dateOfBirth": "2001-12-21T00:00:00.000",
+    "gender": "female",
+    "phoneNumber": "094341232"
+  },
+  {
+    "patientId": "P5",
+    "fullName": "Michael Carter",
+    "dateOfBirth": "1995-05-18T00:00:00.000",
+    "gender": "male",
+    "phoneNumber": "0987654321"
+  },
+  {
+    "patientId": "P6",
+    "fullName": "Samantha Lee",
+    "dateOfBirth": "2000-03-22T00:00:00.000",
+    "gender": "female",
+    "phoneNumber": "0971234567"
+  },
+  {
+    "patientId": "P7",
+    "fullName": "Daniel Kim",
+    "dateOfBirth": "1997-09-15T00:00:00.000",
+    "gender": "male",
+    "phoneNumber": "0912345678"
+  },
+  {
+    "patientId": "P8",
+    "fullName": "Olivia Nguyen",
+    "dateOfBirth": "2002-07-30T00:00:00.000",
+    "gender": "female",
+    "phoneNumber": "0958765432"
+  },
+  {
+    "patientId": "P10",
+    "fullName": "Alicia Tan",
+    "dateOfBirth": "1990-10-12T00:00:00.000",
+    "gender": "female",
+    "phoneNumber": "012983645"
+  }
+]

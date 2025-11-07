@@ -1,0 +1,80 @@
+[
+  {
+    "doctorId": "D1",
+    "fullName": "Alexander Chen",
+    "department": "radiology",
+    "gender": "female",
+    "dateOfBirth": "1983-04-22T00:00:00.000",
+    "startWorkingDate": "2012-09-10T00:00:00.000",
+    "phoneNumber": "0968123456",
+    "email": "alex.chen@cityhospital.com",
+    "licenseNumber": "LIC-87345",
+    "specialization": "radiologist",
+    "previousExperience": 2
+  },
+  {
+    "doctorId": "D2",
+    "fullName": "Priya Shama",
+    "department": "pediatrics",
+    "gender": "female",
+    "dateOfBirth": "1989-07-15T00:00:00.000",
+    "startWorkingDate": "2016-02-10T00:00:00.000",
+    "phoneNumber": "0923678451",
+    "email": "priya.sharma@cityhospital.com",
+    "licenseNumber": "LIC-98234",
+    "specialization": "pediatrician",
+    "previousExperience": 2
+  },
+  {
+    "doctorId": "D3",
+    "fullName": "Samuel Thompson",
+    "department": "surgery",
+    "gender": "male",
+    "dateOfBirth": "1975-06-10T00:00:00.000",
+    "startWorkingDate": "2010-08-15T00:00:00.000",
+    "phoneNumber": "0965123456",
+    "email": "samuel.thompson@cityhospital.com",
+    "licenseNumber": "LIC-67584",
+    "specialization": "surgeon",
+    "previousExperience": 3
+  },
+  {
+    "doctorId": "D4",
+    "fullName": "Emily Watson",
+    "department": "maternity",
+    "gender": "female",
+    "dateOfBirth": "1990-03-25T00:00:00.000",
+    "startWorkingDate": "2015-05-10T00:00:00.000",
+    "phoneNumber": "0923456789",
+    "email": "emily.watson@cityhospital.com",
+    "licenseNumber": "LIC-89321",
+    "specialization": "obstetrician",
+    "previousExperience": 2
+  },
+  {
+    "doctorId": "D5",
+    "fullName": "Robert Green",
+    "department": "emergency",
+    "gender": "male",
+    "dateOfBirth": "1982-11-12T00:00:00.000",
+    "startWorkingDate": "2008-01-20T00:00:00.000",
+    "phoneNumber": "0976543210",
+    "email": "robert.green@cityhospital.com",
+    "licenseNumber": "LIC-78123",
+    "specialization": "emergencyPhysician",
+    "previousExperience": 1
+  },
+  {
+    "doctorId": "D6",
+    "fullName": "Sophia Martinez",
+    "department": "general",
+    "gender": "female",
+    "dateOfBirth": "1988-09-05T00:00:00.000",
+    "startWorkingDate": "2013-04-15T00:00:00.000",
+    "phoneNumber": "0945678912",
+    "email": "sophia.martinez@cityhospital.com",
+    "licenseNumber": "LIC-90231",
+    "specialization": "generalMedicine",
+    "previousExperience": 0
+  }
+]
